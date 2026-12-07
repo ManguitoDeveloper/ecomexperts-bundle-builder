@@ -27,7 +27,7 @@
 }
 
 .stepBoxOpen {
-  border-radius: 10px;
+  border-radius: 16px;
   border-bottom-color: transparent;
   background-color: var(--color-surface);
 }

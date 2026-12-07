@@ -20,7 +20,7 @@
   align-items: center;
   justify-content: center;
   border: 1px solid transparent;
-  border-radius: 5px;
+  border-radius: 4px;
   cursor: pointer;
   color: var(--color-text-secondary);
   font-weight: 500;
