@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ecomexperts-bundle-builder-sigma.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo on Vercel" /></a>
   <img src="https://img.shields.io/badge/Test_ID-47918-F5A623?style=flat-square" alt="Test ID 47918" />
   <img src="https://img.shields.io/badge/Next.js-16.5-1F1F1F?style=flat-square&logo=next.js&logoColor=white" alt="Next.js 16.5" />
   <img src="https://img.shields.io/badge/React-19.3-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19.3" />
@@ -42,6 +43,8 @@
 ## Overview
 
 Submission by **Daniel Hernández** (Manguito Developer) for the **EcomExperts Frontend Recruitment Exercise** (Test ID: `47918`).
+
+**Live Demo:** [ecomexperts-bundle-builder-sigma.vercel.app](https://ecomexperts-bundle-builder-sigma.vercel.app/) · **API:** [`/api/bundle`](https://ecomexperts-bundle-builder-sigma.vercel.app/api/bundle)
 
 **Wyze Home Security Bundle Builder** is an interactive, multi-step e-commerce bundle configurator. Shoppers customize cameras across color finishes, pick a cloud monitoring plan, add smart sensors and extra protection accessories, inspect product details in accessible modals, and save or restore their configured system directly in the browser.
 
