@@ -28,6 +28,7 @@
 
 - [Overview](#overview)
 - [Figma vs. Implementation](#figma-vs-implementation)
+- [Requirements Coverage](#requirements-coverage)
 - [Tech Stack](#tech-stack)
 - [Design Palette](#design-palette)
 - [Features at a Glance](#features-at-a-glance)
@@ -73,6 +74,29 @@ Side-by-side comparison across all three target viewports (**Desktop**, **Tablet
 | Figma Design | Live Implementation |
 | :---: | :---: |
 | <img src="docs/screenshots/figma-mobile.webp" alt="Figma mobile design (iPhone 13 & 14)" width="260" /> | <img src="docs/screenshots/app-mobile.webp?v=6" alt="Built mobile implementation (390px)" width="260" /> |
+
+---
+
+## Requirements Coverage
+
+Full traceability against the **EcomExperts Frontend Take-Home Bundle Builder** specification ([Figma reference](https://www.figma.com/design/JYf61etQVqeseX7oY5alGz/Frontend-Test-Figma?node-id=68-8088)):
+
+| Requirement | Status | Implementation & Verification |
+| --- | :---: | --- |
+| **Two-Column Builder + Review Layout** | Done | Sticky `396px` **Your security system** panel beside the 4-step accordion (`BundleBuilder.tsx`, `ReviewPanel.tsx`). |
+| **4-Step Accordion & `Next:` CTAs** | Done | **Step 1: Choose your cameras** (open on load), **Step 2: Choose your plan**, **Step 3: Choose your sensors**, **Step 4: Add extra protection**. Each header renders `STEP X OF 4`, its Figma `26×26` icon, `22px` `Gilroy-SemiBold` title, `N selected` count, rounded `10×7` triangle indicator, and a `Next: …` step-advance button (`StepAccordion.tsx`). |
+| **Product Cards & Optional Elements** | Done | Data-driven rendering of optional discount pills (`Save 22%`, `Save 12%`), studio WebP photo, title, description + `Learn More` modal trigger, optional color variant chips, split quantity stepper, and compare-at/active pricing. Cards with total quantity `> 0` render the selected `#4E2FD2` border (`ProductCard.tsx`, `PlanCard.tsx`). |
+| **Desktop Fidelity** | Done | Matched to Figma inspector values: self-hosted full `Gilroy` weights (`Regular`, `Italic`, `Medium`, `SemiBold`, `Bold`), `16px` card/panel radii, `2px` (`26px` tall, `22×22` thumb) variant chips, `4px` split stepper buttons with distinct enabled/disabled states, `4px` rounded financing badge, and `41×41` white review thumbnails (including `Fast Shipping`). |
+| **Responsiveness (Tablet & Mobile)** | Done | **Tablet (`768px–1023px`)**: 3-column vertical product grid with centered bottom pair over a 2-column Review Panel with `"30-day hassle-free returns"`. **Mobile (`< 768px`)**: centered `"Let's get started!"` heading, full-bleed `0px`-radius lavender step & review panels, `N selected` visible on every header, zero horizontal overflow down to `375px`. |
+| **Per-Variant Quantity Selector** | Done | Every finish (`White`, `Grey`, `Black`) tracks an independent quantity keyed by `${productId}:${variantId}` (`reducer.ts`). Switching finishes switches the card stepper to that finish's count without altering other finishes; every finish with count `> 0` appears as its own Review Panel line. Variantless items (e.g., `Wyze Duo Cam Doorbell`) omit the selector. |
+| **Synchronized Quantity Steppers** | Done | Card steppers and Review Panel steppers share a single Zustand store (`useBundleStore.ts`). Changing either updates both controls, card selection state, step counters, shipping, financing, savings, and totals immediately. |
+| **`"N selected"` Step Counter** | Done | Counts distinct selected items in each step (`pricing.ts`), dynamically updating on every add, remove, variant split, or plan change. |
+| **Live Review Panel & Pricing Math** | Done | Groups active items under **Cameras, Sensors, Accessories, Plan** with `Fast Shipping` (`$5.99` -> `FREE`), vector 100% satisfaction guarantee badge, `as low as .../mo` 12-month financing estimate, struck-through compare-at total, active total, and savings callout — computed in integer cents (`pricing.ts`). |
+| **Data-Driven JSON + Seeded Initial State** | Done | Entire catalog and starter selections live in `src/features/bundle-builder/data/bundle-catalog.json` and are validated at runtime with Zod (`catalog.schemas.ts`). Loads matching Figma Frame 1735 (including pre-populated sensors, microSD accessory, and `Cam Unlimited` plan). |
+| **Backend API Route (`GET /api/bundle`)** | Bonus | Served via a Next.js App Router Route Handler (`src/app/api/bundle/route.ts`) with `Cache-Control` headers and TanStack Query background synchronization (`bundleApi.ts`). |
+| **Persistence (`"Save my system for later"`)** | Done | Saves full bundle state (per-variant quantities, active finishes, selected plan, open step) to `localStorage` (`wyze-bundle-builder-v1`) with Zod validation (`storage.ts`). Reloading restores the exact saved system, plus a `"Reset to default"` action to return to the starter bundle. |
+| **Checkout & `Learn More` Modals** | Done | Accessible modals (`Modal.tsx`, `CheckoutModal.tsx`, `LearnMoreModal.tsx`) with `Escape` / backdrop dismiss, itemized checkout receipt, and empty-bundle guard (`"Restore starter bundle"`). |
+| **Clean-Clone Deliverable & Automated Tests** | Done | Public GitHub repo, live Vercel deployment, zero-config `npm install && npm run dev` / `npm run build`, and 82 automated Vitest + React Testing Library tests covering domain math, variant state, storage persistence, API route, i18n, and UI flows. |
 
 ---
 
