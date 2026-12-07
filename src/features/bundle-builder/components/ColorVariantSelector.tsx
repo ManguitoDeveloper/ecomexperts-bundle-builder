@@ -39,8 +39,8 @@ export function ColorVariantSelector({
             <Image
               src={variant.imageSrc}
               alt=""
-              width={14}
-              height={14}
+              width={22}
+              height={22}
               unoptimized
               className={styles.thumb}
             />

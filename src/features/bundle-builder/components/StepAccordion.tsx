@@ -70,7 +70,7 @@ export function StepAccordion({
                 onClick={() => onToggleStep(step.id)}
               >
                 <span className={styles.stepHeaderLeft}>
-                  <StepIcon className={styles.stepIcon} width={22} height={22} />
+                  <StepIcon className={styles.stepIcon} width={26} height={26} />
                   <span className={styles.stepTitle}>{t(stepCopyKeys.title)}</span>
                 </span>
 
