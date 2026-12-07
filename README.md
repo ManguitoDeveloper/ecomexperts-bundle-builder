@@ -60,19 +60,19 @@ Side-by-side comparison across all three target viewports (**Desktop**, **Tablet
 
 | Figma Design | Live Implementation |
 | :---: | :---: |
-| <img src="docs/screenshots/figma-desktop.webp" alt="Figma desktop design (Frame 1735)" width="460" /> | <img src="docs/screenshots/app-desktop.webp?v=5" alt="Built desktop implementation (1280px)" width="460" /> |
+| <img src="docs/screenshots/figma-desktop.webp" alt="Figma desktop design (Frame 1735)" width="460" /> | <img src="docs/screenshots/app-desktop.webp?v=6" alt="Built desktop implementation (1280px)" width="460" /> |
 
 ### Tablet (`768px–1023px` — Frame 1736)
 
 | Figma Design | Live Implementation |
 | :---: | :---: |
-| <img src="docs/screenshots/figma-tablet.webp" alt="Figma tablet suggested layout (Frame 1736)" width="420" /> | <img src="docs/screenshots/app-tablet.webp?v=5" alt="Built tablet implementation (840px)" width="420" /> |
+| <img src="docs/screenshots/figma-tablet.webp" alt="Figma tablet suggested layout (Frame 1736)" width="420" /> | <img src="docs/screenshots/app-tablet.webp?v=6" alt="Built tablet implementation (840px)" width="420" /> |
 
 ### Mobile (`< 768px` — iPhone 13 & 14)
 
 | Figma Design | Live Implementation |
 | :---: | :---: |
-| <img src="docs/screenshots/figma-mobile.webp" alt="Figma mobile design (iPhone 13 & 14)" width="260" /> | <img src="docs/screenshots/app-mobile.webp?v=5" alt="Built mobile implementation (390px)" width="260" /> |
+| <img src="docs/screenshots/figma-mobile.webp" alt="Figma mobile design (iPhone 13 & 14)" width="260" /> | <img src="docs/screenshots/app-mobile.webp?v=6" alt="Built mobile implementation (390px)" width="260" /> |
 
 ---
 
