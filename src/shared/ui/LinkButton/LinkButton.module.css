@@ -1,0 +1,47 @@
+.linkButton {
+  position: relative;
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.inline {
+  display: inline;
+  padding: 0;
+  color: var(--color-brand);
+}
+
+.inline:hover:not(:disabled) {
+  color: var(--color-brand-hover);
+}
+
+.muted {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
+  color: var(--color-text-secondary);
+}
+
+.muted::after {
+  content: "";
+  position: absolute;
+  inset: -3px -8px;
+}
+
+.muted:hover:not(:disabled) {
+  color: var(--color-text-primary);
+}
+
+.italic {
+  font-style: italic;
+}
+
+.linkButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

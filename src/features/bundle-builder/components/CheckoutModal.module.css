@@ -1,0 +1,185 @@
+.intro {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.emptyReceipt {
+  margin-top: 16px;
+  padding: 20px 16px;
+  border-radius: 12px;
+  background-color: #f6f8ff;
+  border: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.emptyText {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.receiptCard {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background-color: #f6f8ff;
+  border: 1px solid var(--color-border);
+}
+
+.receiptGroup + .receiptGroup {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-divider);
+}
+
+.sectionLabel {
+  margin-bottom: 6px;
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+}
+
+.row:first-child {
+  padding-top: 4px;
+}
+
+.row:last-child {
+  padding-bottom: 2px;
+}
+
+.row + .row {
+  border-top: 1px solid var(--color-border);
+}
+
+.rowLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.thumbBox {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px;
+}
+
+.planIcon {
+  flex-shrink: 0;
+}
+
+.planThumb {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.titleCluster {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.rowTitle {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-text-primary);
+  overflow-wrap: break-word;
+}
+
+.totalsSection {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.totalsRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.totalLabel {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.reassuranceRow {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.returnsNote {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.savingsBanner {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background-color: #e6f7f4;
+  border: 1px solid #b5e7de;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #077a66;
+}
+
+.savingsIcon {
+  flex-shrink: 0;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+@media (max-width: 479px) {
+  .receiptCard {
+    padding: 12px;
+  }
+
+  .actions {
+    flex-direction: column-reverse;
+  }
+
+  .actionButton {
+    width: 100%;
+  }
+}

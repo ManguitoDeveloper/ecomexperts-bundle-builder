@@ -1,0 +1,147 @@
+.heroCard {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px;
+  border-radius: 12px;
+  background-color: #f6f8ff;
+  border: 1px solid var(--color-border);
+}
+
+.imageBox {
+  flex: 0 0 112px;
+  width: 112px;
+  height: 112px;
+  border-radius: 12px;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.eyebrowRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.finishesBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.finishesLabel {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.finishesList {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.finishItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.finishDot {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(31, 31, 31, 0.22);
+  flex-shrink: 0;
+}
+
+.finishName {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.summary {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.highlightsHeading {
+  margin-top: 18px;
+}
+
+.highlightsList {
+  list-style: none;
+  margin-top: 12px;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.highlightItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+}
+
+.checkIcon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.actions {
+  margin-top: 22px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.closeAction {
+  min-width: 104px;
+}
+
+@media (max-width: 440px) {
+  .heroCard {
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .imageBox {
+    flex: 0 0 92px;
+    width: 92px;
+    height: 92px;
+    padding: 10px;
+  }
+
+  .closeAction {
+    width: 100%;
+  }
+}

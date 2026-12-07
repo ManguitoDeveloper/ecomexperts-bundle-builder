@@ -1,0 +1,75 @@
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #edf4ff;
+  --color-surface-card: #ffffff;
+  --color-brand: #4e2fd2;
+  --color-brand-hover: #3f23b5;
+  --color-price-strike: #de574b;
+  --color-price-active: #1f1f1f;
+  --color-teal: #2caf99;
+  --color-chip-active-bg: #f6fffc;
+  --color-text-primary: #1f1f1f;
+  --color-text-secondary: #5c6470;
+  --color-text-muted: #8a94a6;
+  --color-border: #e5e9f2;
+  --color-divider: #d6e0f0;
+  --color-stepper-bg: #f5f7fa;
+  --color-brand-tint: #f3f0ff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+li {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

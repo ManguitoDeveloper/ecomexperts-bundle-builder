@@ -1,0 +1,21 @@
+{
+  "actions": {
+    "close": "Close",
+    "done": "Done"
+  },
+  "pricing": {
+    "free": "FREE"
+  },
+  "billing": {
+    "mo": "mo"
+  },
+  "modal": {
+    "closeDialog": "Close dialog",
+    "closeDialogNamed": "Close {{title}} dialog"
+  },
+  "quantityStepper": {
+    "decrease": "Decrease quantity for {{label}}",
+    "increase": "Increase quantity for {{label}}",
+    "quantityLabel": "{{label}} quantity: {{count}}"
+  }
+}

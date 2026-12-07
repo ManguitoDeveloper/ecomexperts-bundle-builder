@@ -1,0 +1,52 @@
+.pageShell {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 24px 56px;
+}
+
+.mobileHeading {
+  display: none;
+  margin-bottom: 18px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 396px;
+  gap: 32px;
+  align-items: start;
+}
+
+.stepsColumn {
+  min-width: 0;
+}
+
+.reviewColumn {
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .pageShell {
+    padding: 28px 20px 44px;
+  }
+
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .pageShell {
+    padding: 20px 16px 36px;
+  }
+
+  .mobileHeading {
+    display: block;
+  }
+}

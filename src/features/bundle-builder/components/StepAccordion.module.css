@@ -1,0 +1,156 @@
+.accordion {
+  display: flex;
+  flex-direction: column;
+}
+
+.stepSection {
+  border-top: 1px solid var(--color-border);
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.stepSection:last-child {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.stepEyebrow {
+  margin-bottom: 8px;
+}
+
+.stepBox {
+  border-radius: 10px;
+  padding: 12px 20px;
+  background-color: transparent;
+  transition: background-color 180ms ease;
+}
+
+.stepBoxOpen {
+  background-color: var(--color-surface);
+}
+
+.stepHeaderButton {
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.stepHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.stepIcon {
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+}
+
+.stepTitle {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-text-primary);
+}
+
+.stepHeaderRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.selectedCountOpen {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-brand);
+}
+
+.selectedCountCollapsed {
+  display: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-brand);
+}
+
+.chevron {
+  display: block;
+  color: var(--color-brand);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.panelContent {
+  padding-bottom: 10px;
+}
+
+.cardsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  padding-top: 16px;
+}
+
+.cardSlot {
+  flex: 0 0 calc((100% - 14px) / 2);
+  min-width: 0;
+  display: flex;
+}
+
+.cardSlotPlan {
+  flex: 0 0 calc((100% - 28px) / 3);
+}
+
+.cardSlot > * {
+  width: 100%;
+}
+
+.nextButtonRow {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .cardSlot {
+    flex: 0 0 calc((100% - 28px) / 3);
+  }
+}
+
+@media (max-width: 767px) {
+  .stepBox {
+    padding: 10px 12px;
+  }
+
+  .panelContent {
+    padding-bottom: 8px;
+  }
+
+  .stepTitle {
+    font-size: 17px;
+  }
+
+  .selectedCountCollapsed {
+    display: inline;
+  }
+
+  .cardSlot,
+  .cardSlotPlan {
+    flex: 1 1 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stepBox,
+  .chevron {
+    transition: none;
+  }
+}

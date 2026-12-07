@@ -1,0 +1,89 @@
+{
+  "mobileHeading": "Let's get started!",
+  "steps": {
+    "cameras": {
+      "label": "STEP 1 OF 4",
+      "title": "Choose your cameras",
+      "nextLabel": "Next: Choose your plan"
+    },
+    "plan": {
+      "label": "STEP 2 OF 4",
+      "title": "Choose your plan",
+      "nextLabel": "Next: Choose your sensors"
+    },
+    "sensors": {
+      "label": "STEP 3 OF 4",
+      "title": "Choose your sensors",
+      "nextLabel": "Next: Add extra protection"
+    },
+    "accessories": {
+      "label": "STEP 4 OF 4",
+      "title": "Add extra protection"
+    }
+  },
+  "step": {
+    "selectedCount": "{{count}} selected"
+  },
+  "categories": {
+    "cameras": "CAMERAS",
+    "sensors": "SENSORS",
+    "accessories": "ACCESSORIES",
+    "plan": "PLAN",
+    "shipping": "SHIPPING"
+  },
+  "shipping": {
+    "fastShipping": "Fast Shipping"
+  },
+  "actions": {
+    "learnMore": "Learn More",
+    "select": "Select",
+    "selected": "Selected",
+    "checkout": "Checkout",
+    "saveForLater": "Save my system for later",
+    "resetToDefault": "Reset to default",
+    "restoreStarterBundle": "Restore starter bundle",
+    "continueEditing": "Continue editing"
+  },
+  "product": {
+    "colorOptionsAriaLabel": "{{productName}} color options",
+    "requiredHubHelper": "Required and included free while sensors are selected."
+  },
+  "review": {
+    "panelAriaLabel": "Security system summary",
+    "eyebrow": "REVIEW",
+    "heading": "Your security system",
+    "subtitle": "Review your personalized protection system designed to keep what matters most safe.",
+    "emptyText": "Your security bundle is currently empty. Add cameras, sensors, or a plan to get started."
+  },
+  "guarantee": {
+    "title": "30-day hassle-free returns",
+    "description": "If you're not totally in love with the product, we will refund you 100%.",
+    "badgeAriaLabel": "100% Wyze satisfaction guarantee — Try worry-free for 30 days",
+    "ringText": "Try worry-free for 30 days"
+  },
+  "pricing": {
+    "financingMonthly": "as low as {{amount}}/mo",
+    "savingsReview": "Congrats! You're saving {{amount}} on your security bundle!",
+    "savingsCheckout": "You are saving {{amount}} on this bundle!"
+  },
+  "save": {
+    "success": "Saved! Your system will be restored when you return.",
+    "error": "Unable to save your system in this browser."
+  },
+  "learnMore": {
+    "eyebrow": {
+      "cameras": "CAMERA",
+      "sensors": "SENSOR",
+      "accessories": "ACCESSORY",
+      "plan": "MONITORING PLAN"
+    },
+    "availableFinishes": "Available finishes",
+    "keyHighlights": "Key highlights"
+  },
+  "checkout": {
+    "title": "Bundle Order Summary",
+    "intro": "Your custom Wyze Home Security bundle is ready. Review your itemized selections below before proceeding.",
+    "emptyText": "Your bundle has no selected items yet. Add cameras, sensors, or a monitoring plan to review your order.",
+    "estimatedTotal": "Estimated Bundle Total"
+  }
+}

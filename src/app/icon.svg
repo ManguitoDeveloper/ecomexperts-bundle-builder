@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="wyze-fav-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B3BE8" />
+      <stop offset="100%" stop-color="#3B21B0" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#wyze-fav-bg)" />
+  <g transform="translate(32 32.5) scale(9.2) translate(-6.5365 -9.92)" fill="#FFFFFF">
+    <path d="M6.2639 8.3H5.7241L6.2639 9.56L5.7882 10.65L4.7727 8.3H4.2329L5.6225 11.54H5.9593L6.5365 10.206L7.1137 11.54H7.4504L8.8401 8.3H8.3003L7.2848 10.671L6.2693 8.3H6.2639Z" />
+  </g>
+</svg>
