@@ -130,7 +130,13 @@
 
 @media (max-width: 767px) {
   .stepBox {
-    padding: 10px 12px;
+    margin: 0 -16px;
+    padding: 10px 16px;
+    border-radius: 0;
+  }
+
+  .stepBoxOpen {
+    border-radius: 0;
   }
 
   .panelContent {

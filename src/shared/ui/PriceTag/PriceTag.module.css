@@ -116,7 +116,7 @@
 }
 
 .toneTotal .compare {
-  color: var(--color-price-strike);
+  color: var(--color-text-muted);
 }
 
 .toneTotal .active {
