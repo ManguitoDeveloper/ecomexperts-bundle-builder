@@ -9,10 +9,11 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 3px;
-  padding: 3px 6px 3px 4px;
-  border-radius: 6px;
-  border: 1.5px solid #d7dce5;
+  gap: 4px;
+  min-height: 26px;
+  padding: 2px 7px 2px 5px;
+  border-radius: 2px;
+  border: 1px solid #d7dce5;
   background-color: var(--color-surface-card);
   color: var(--color-text-primary);
   font-size: 11px;
