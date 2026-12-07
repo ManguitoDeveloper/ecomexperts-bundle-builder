@@ -16,7 +16,7 @@ const SEAL_PATH =
 const RING_PATH =
   "M 69.9 32.4 A 74 74 0 1 1 130.1 167.6 A 74 74 0 1 1 69.9 32.4";
 
-const RING_FONT_FAMILY = "var(--font-inter), Inter, sans-serif";
+const RING_FONT_FAMILY = "var(--font-gilroy), -apple-system, BlinkMacSystemFont, sans-serif";
 
 export function SatisfactionGuaranteeBadge({
   size = 96,

@@ -1,13 +1,23 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { I18nProvider } from "@lib/i18n/I18nProvider";
 import { QueryProvider } from "@shared/providers/QueryProvider";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-inter",
+const gilroy = localFont({
+  src: [
+    {
+      path: "./fonts/Gilroy-Light.otf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Gilroy-ExtraBold.otf",
+      weight: "700",
+      style: "normal",
+    },
+  ],
+  variable: "--font-gilroy",
   display: "swap",
 });
 
@@ -19,7 +29,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html lang="en" className={gilroy.variable}>
       <body>
         <QueryProvider>
           <I18nProvider>{children}</I18nProvider>

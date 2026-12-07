@@ -87,7 +87,7 @@ Side-by-side comparison across all three target viewports (**Desktop**, **Tablet
 | Client State | Zustand | `^5.1.0` | Isolated per-mount vanilla store wrapping pure domain reducers |
 | Data Fetching & Cache | TanStack Query (`@tanstack/react-query`) | `^5.108.6` | Client catalog synchronization, caching, and abort-safe background refetching |
 | Styling | CSS Modules + CSS Custom Properties | Built-in | Scoped component styles and centralized tokens in `globals.css` |
-| Typography | `next/font/google` (`Inter`) | Built-in | Self-hosted zero-CLS typography |
+| Typography | `next/font/local` (`Gilroy`) | Built-in | Self-hosted zero-CLS Wyze brand typography (`Gilroy-Light` + `Gilroy-ExtraBold`) |
 | Unit & DOM Testing | Vitest + React Testing Library + `jsdom` | `^4.1.12` / `^16.3.3` | Domain pricing, reducer, storage, API route, and RTL interaction tests |
 | User Interaction & Assertions | `@testing-library/user-event` & `jest-dom` | `^14.6.14` / `^7.0.1` | Realistic pointer/keyboard test coverage and DOM matchers |
 | Linting | ESLint + `eslint-config-next` | `^10` / `16.5.0` | Code quality and Next.js rule enforcement |
@@ -174,7 +174,7 @@ ecomexperts-bundle-builder/
     ├── app/
     │   ├── api/bundle/route.ts        # GET /api/bundle Route Handler
     │   ├── globals.css                # Design tokens & base styles
-    │   ├── layout.tsx                 # Inter font, QueryProvider, I18nProvider & metadata
+    │   ├── layout.tsx                 # Gilroy local font, QueryProvider, I18nProvider & metadata
     │   └── page.tsx                   # Static-shell SSR entrypoint
     ├── features/bundle-builder/
     │   ├── __tests__/
