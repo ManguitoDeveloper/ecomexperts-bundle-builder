@@ -166,7 +166,9 @@ export function ReviewPanel({
                   <hr className={styles.divider} />
                   <div className={styles.shippingRow}>
                     <div className={styles.shippingIdentity}>
-                      <FastShippingIcon width={28} height={20} />
+                      <Thumbnail size="md">
+                        <FastShippingIcon width={26} height={20} />
+                      </Thumbnail>
                       <span className={styles.shippingLabel}>
                         {summary.shipping.label === "Fast Shipping"
                           ? t("bundleBuilder.shipping.fastShipping")

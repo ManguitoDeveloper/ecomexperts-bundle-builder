@@ -43,7 +43,11 @@
 
 @media (max-width: 767px) {
   .pageShell {
-    padding: 20px 16px 36px;
+    padding: 20px 16px 0;
+  }
+
+  .layout {
+    gap: 0;
   }
 
   .mobileHeading {

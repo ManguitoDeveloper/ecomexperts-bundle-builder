@@ -7,22 +7,21 @@ const SIZE_CONFIG: Record<ThumbnailSize, { className: string; imageSize: number 
   md: { className: styles.md, imageSize: 32 },
 };
 
-export function Thumbnail({
-  src,
-  alt,
-  size = "md",
-  className,
-}: ThumbnailProps) {
-  const sizeConfig = SIZE_CONFIG[size];
-  const classes = [styles.thumbnail, sizeConfig.className, className ?? ""]
+export function Thumbnail(props: ThumbnailProps) {
+  const sizeConfig = SIZE_CONFIG[props.size ?? "md"];
+  const classes = [styles.thumbnail, sizeConfig.className, props.className ?? ""]
     .filter(Boolean)
     .join(" ");
+
+  if (props.src === undefined) {
+    return <div className={classes}>{props.children}</div>;
+  }
 
   return (
     <div className={classes}>
       <Image
-        src={src}
-        alt={alt}
+        src={props.src}
+        alt={props.alt}
         width={sizeConfig.imageSize}
         height={sizeConfig.imageSize}
         unoptimized
