@@ -7,14 +7,14 @@ export interface ChevronIconProps extends SVGProps<SVGSVGElement> {
 export function ChevronIcon({
   direction = "down",
   width = 10,
-  height = 10,
+  height = 7,
   style,
   ...props
 }: ChevronIconProps) {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 12 12"
+      viewBox="0 0 10 7"
       width={width}
       height={height}
       fill="none"
@@ -25,7 +25,7 @@ export function ChevronIcon({
       }}
       {...props}
     >
-      <path d="M2.25 4L6 8.25L9.75 4H2.25Z" fill="currentColor" />
+      <path d="M0 0L5 7L10 0H0Z" fill="currentColor" />
     </svg>
   );
 }

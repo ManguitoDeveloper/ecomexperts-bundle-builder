@@ -88,7 +88,7 @@ export function StepAccordion({
                     direction={isOpen ? "up" : "down"}
                     className={styles.chevron}
                     width={10}
-                    height={10}
+                    height={7}
                   />
                 </span>
               </button>
