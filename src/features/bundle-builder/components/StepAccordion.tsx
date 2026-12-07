@@ -58,9 +58,9 @@ export function StepAccordion({
 
         return (
           <section key={step.id} className={styles.stepSection}>
-            <Eyebrow className={styles.stepEyebrow}>{t(stepCopyKeys.label)}</Eyebrow>
-
             <div className={stepBoxClassName}>
+              <Eyebrow className={styles.stepEyebrow}>{t(stepCopyKeys.label)}</Eyebrow>
+
               <button
                 id={headerId}
                 type="button"
