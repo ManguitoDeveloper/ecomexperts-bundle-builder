@@ -3,7 +3,7 @@
   display: flex;
   align-items: stretch;
   gap: 12px;
-  padding: 14px 14px 14px 12px;
+  padding: 12px 14px 12px 12px;
   border-radius: 16px;
   background-color: var(--color-surface-card);
   border: 1.5px solid transparent;
@@ -65,7 +65,7 @@
 
 .footer {
   margin-top: auto;
-  padding-top: 12px;
+  padding-top: 8px;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
