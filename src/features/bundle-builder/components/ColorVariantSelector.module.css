@@ -1,7 +1,7 @@
 .group {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 4px;
   margin-top: 10px;
 }
 
@@ -9,16 +9,16 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 3px;
   height: 26px;
-  padding: 1px 8px 1px 4px;
+  padding: 1px 5px 1px 3px;
   border-radius: 2px;
   border: 1px solid #d7dce5;
   background-color: var(--color-surface-card);
   color: var(--color-text-primary);
   font-size: 10.5px;
   font-weight: 500;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   line-height: 1;
   cursor: pointer;
   transition: border-color 140ms ease, background-color 140ms ease;
