@@ -87,6 +87,7 @@
 
 .chevron {
   display: block;
+  margin-top: 2px;
   color: var(--color-brand);
   transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
 }

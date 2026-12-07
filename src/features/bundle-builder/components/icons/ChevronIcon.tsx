@@ -25,7 +25,10 @@ export function ChevronIcon({
       }}
       {...props}
     >
-      <path d="M0 0L5 7L10 0H0Z" fill="currentColor" />
+      <path
+        d="M1.1 0.4H8.9C9.5 0.4 9.85 1.08 9.48 1.56L5.58 6.52C5.28 6.9 4.72 6.9 4.42 6.52L0.52 1.56C0.15 1.08 0.5 0.4 1.1 0.4Z"
+        fill="currentColor"
+      />
     </svg>
   );
 }
