@@ -4,27 +4,30 @@
 }
 
 .stepSection {
-  border-top: 1px solid var(--color-border);
-  padding-top: 12px;
-  padding-bottom: 12px;
+  padding-top: 10px;
+  padding-bottom: 4px;
 }
 
-.stepSection:last-child {
-  border-bottom: 1px solid var(--color-border);
+.stepSection:first-child {
+  padding-top: 0;
 }
 
 .stepEyebrow {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .stepBox {
-  border-radius: 10px;
+  border-radius: 0;
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
   padding: 12px 20px;
   background-color: transparent;
-  transition: background-color 180ms ease;
+  transition: background-color 180ms ease, border-color 180ms ease;
 }
 
 .stepBoxOpen {
+  border-radius: 10px;
+  border-color: transparent;
   background-color: var(--color-surface);
 }
 
