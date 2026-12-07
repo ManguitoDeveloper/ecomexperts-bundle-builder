@@ -72,7 +72,7 @@ Side-by-side comparison across all three target viewports (**Desktop**, **Tablet
 
 | Figma Design | Live Implementation |
 | :---: | :---: |
-| <img src="docs/screenshots/figma-mobile.webp" alt="Figma mobile design (iPhone 13 & 14)" width="260" /> | <img src="docs/screenshots/app-mobile.webp" alt="Built mobile implementation (390px)" width="260" /> |
+| <img src="docs/screenshots/figma-mobile.webp" alt="Figma mobile design (iPhone 13 & 14)" width="260" /> | <img src="docs/screenshots/app-mobile.webp?v=2" alt="Built mobile implementation (390px)" width="260" /> |
 
 ---
 
