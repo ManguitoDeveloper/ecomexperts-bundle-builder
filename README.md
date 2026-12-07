@@ -26,6 +26,7 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Figma vs. Implementation](#figma-vs-implementation)
 - [Tech Stack](#tech-stack)
 - [Design Palette](#design-palette)
 - [Features at a Glance](#features-at-a-glance)
@@ -45,6 +46,30 @@ Submission by **Daniel Hernández** (Manguito Developer) for the **EcomExperts F
 **Wyze Home Security Bundle Builder** is an interactive, multi-step e-commerce bundle configurator. Shoppers customize cameras across color finishes, pick a cloud monitoring plan, add smart sensors and extra protection accessories, inspect product details in accessible modals, and save or restore their configured system directly in the browser.
 
 The initial starter bundle renders immediately on the server from a validated static catalog (`getBundleCatalog()`), while client hydration restores saved `localStorage` state and synchronizes with `GET /api/bundle` without layout shift or hydration mismatches.
+
+---
+
+## Figma vs. Implementation
+
+Side-by-side comparison across all three target viewports (**Desktop**, **Tablet**, and **Mobile**):
+
+### Desktop (`>= 1024px` — Frame 1735)
+
+| Figma Design | Live Implementation |
+| :---: | :---: |
+| <img src="docs/screenshots/figma-desktop.webp" alt="Figma desktop design (Frame 1735)" width="460" /> | <img src="docs/screenshots/app-desktop.webp" alt="Built desktop implementation (1440px)" width="460" /> |
+
+### Tablet (`768px–1023px` — Frame 1736)
+
+| Figma Design | Live Implementation |
+| :---: | :---: |
+| <img src="docs/screenshots/figma-tablet.webp" alt="Figma tablet suggested layout (Frame 1736)" width="420" /> | <img src="docs/screenshots/app-tablet.webp" alt="Built tablet implementation (900px)" width="420" /> |
+
+### Mobile (`< 768px` — iPhone 13 & 14)
+
+| Figma Design | Live Implementation |
+| :---: | :---: |
+| <img src="docs/screenshots/figma-mobile.webp" alt="Figma mobile design (iPhone 13 & 14)" width="260" /> | <img src="docs/screenshots/app-mobile.webp" alt="Built mobile implementation (390px)" width="260" /> |
 
 ---
 
