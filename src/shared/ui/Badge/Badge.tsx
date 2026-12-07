@@ -1,5 +1,10 @@
 import styles from "./Badge.module.css";
-import type { BadgeProps, BadgeSize, BadgeTone } from "./Badge.types";
+import type {
+  BadgeProps,
+  BadgeShape,
+  BadgeSize,
+  BadgeTone,
+} from "./Badge.types";
 
 const TONE_CLASS: Record<BadgeTone, string> = {
   brand: styles.brand,
@@ -12,9 +17,15 @@ const SIZE_CLASS: Record<BadgeSize, string> = {
   md: styles.md,
 };
 
+const SHAPE_CLASS: Record<BadgeShape, string> = {
+  pill: styles.pill,
+  rounded: styles.rounded,
+};
+
 export function Badge({
   tone = "brand",
   size = "sm",
+  shape = "pill",
   className,
   children,
   ...rest
@@ -23,6 +34,7 @@ export function Badge({
     styles.badge,
     TONE_CLASS[tone],
     SIZE_CLASS[size],
+    SHAPE_CLASS[shape],
     className ?? "",
   ]
     .filter(Boolean)

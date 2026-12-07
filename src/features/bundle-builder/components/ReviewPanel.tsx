@@ -216,7 +216,7 @@ export function ReviewPanel({
 
             <div className={styles.totalsBlock}>
               {summary.financingMonthlyCents !== null ? (
-                <Badge tone="brand" size="md">
+                <Badge tone="brand" size="md" shape="rounded">
                   {t("bundleBuilder.pricing.financingMonthly", {
                     amount: formatCents(summary.financingMonthlyCents),
                   })}
