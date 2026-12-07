@@ -1,20 +1,17 @@
 .stepper {
   display: inline-flex;
   align-items: center;
-  border: 1px solid var(--color-border);
-  border-radius: 6px;
-  background-color: var(--color-stepper-bg);
+  gap: 4px;
   color: var(--color-text-primary);
   user-select: none;
 }
 
 .card {
-  height: 30px;
+  height: 28px;
 }
 
 .compact {
-  height: 26px;
-  background-color: var(--color-surface-card);
+  height: 24px;
 }
 
 .stepButton {
@@ -23,12 +20,12 @@
   align-items: center;
   justify-content: center;
   border: none;
-  background: transparent;
+  border-radius: 5px;
   cursor: pointer;
   color: var(--color-text-primary);
   font-weight: 500;
   padding: 0;
-  transition: color 140ms ease;
+  transition: color 140ms ease, background-color 140ms ease;
 }
 
 .stepButton::after {
@@ -38,19 +35,22 @@
 }
 
 .card .stepButton {
-  width: 28px;
-  height: 28px;
+  width: 26px;
+  height: 26px;
   font-size: 14px;
+  background-color: var(--color-stepper-bg);
 }
 
 .compact .stepButton {
   width: 22px;
-  height: 24px;
+  height: 22px;
   font-size: 13px;
+  background-color: var(--color-surface-card);
 }
 
 .stepButton:hover:not(:disabled) {
   color: var(--color-brand);
+  background-color: var(--color-brand-tint);
 }
 
 .stepButton:disabled {
@@ -73,8 +73,8 @@
 }
 
 .compact .count {
-  min-width: 18px;
-  font-size: 12px;
+  min-width: 20px;
+  font-size: 12.5px;
 }
 
 @media (prefers-reduced-motion: reduce) {
