@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { Analytics } from "@vercel/analytics/next";
 import { I18nProvider } from "@lib/i18n/I18nProvider";
 import { QueryProvider } from "@shared/providers/QueryProvider";
 import "./globals.css";
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <QueryProvider>
           <I18nProvider>{children}</I18nProvider>
         </QueryProvider>
+        <Analytics />
       </body>
     </html>
   );
