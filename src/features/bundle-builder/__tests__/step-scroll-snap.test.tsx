@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { BundleBuilder } from "@features/bundle-builder/components/BundleBuilder";
+import { BundleBuilder } from "@features/bundle-builder/components/BundleBuilder/BundleBuilder";
 import { getBundleCatalog } from "@features/bundle-builder/domain/catalog";
 import { createInitialBundleState } from "@features/bundle-builder/domain/reducer";
 import { saveBundleState } from "@features/bundle-builder/domain/storage";

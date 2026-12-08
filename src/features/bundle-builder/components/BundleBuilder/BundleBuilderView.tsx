@@ -2,14 +2,14 @@
 
 import { useCallback, useState } from "react";
 import type { BundlePlan, BundleProduct } from "@features/bundle-builder/types/bundle";
+import { CheckoutModal } from "@features/bundle-builder/components/CheckoutModal/CheckoutModal";
+import { LearnMoreModal } from "@features/bundle-builder/components/LearnMoreModal/LearnMoreModal";
+import type { LearnMoreTarget } from "@features/bundle-builder/components/LearnMoreModal/LearnMoreModal.types";
+import { ReviewPanel } from "@features/bundle-builder/components/ReviewPanel/ReviewPanel";
+import { StepAccordion } from "@features/bundle-builder/components/StepAccordion/StepAccordion";
 import { useI18n } from "@lib/i18n/I18nProvider";
 import styles from "./BundleBuilder.module.css";
 import type { BundleBuilderViewProps } from "./BundleBuilderView.types";
-import { CheckoutModal } from "./CheckoutModal";
-import { LearnMoreModal } from "./LearnMoreModal";
-import type { LearnMoreTarget } from "./LearnMoreModal.types";
-import { ReviewPanel } from "./ReviewPanel";
-import { StepAccordion } from "./StepAccordion";
 
 export function BundleBuilderView({
   catalog,

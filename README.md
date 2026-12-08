@@ -206,31 +206,20 @@ ecomexperts-bundle-builder/
     │   │   ├── bundle-builder.test.tsx# End-to-end RTL interaction tests
     │   │   ├── data-layer.test.ts     # bundleApi & isolated Zustand store tests
     │   │   ├── pricing-and-state.test.ts # Integer-cent math, reducer & Hub lock tests
+    │   │   ├── step-scroll-snap.test.tsx # Step scroll-snap viewport & reduced-motion tests
     │   │   └── storage.test.ts        # localStorage schema & normalization tests
     │   ├── api/
     │   │   └── bundleApi.ts           # Typed /api/bundle fetcher, error class & query key
     │   ├── components/
     │   │   ├── icons/                 # StepCameraIcon, SatisfactionGuaranteeBadge & SVGs
-    │   │   ├── BundleBuilder.tsx      # Stateful container wired to useBundleBuilder
-    │   │   ├── BundleBuilder.types.ts # Container props contract
-    │   │   ├── BundleBuilderView.tsx  # Responsive layout shell
-    │   │   ├── BundleBuilderView.types.ts # Layout shell props contract
-    │   │   ├── CheckoutModal.tsx      # Itemized checkout summary dialog
-    │   │   ├── CheckoutModal.types.ts # Checkout dialog props contract
-    │   │   ├── ColorVariantSelector.tsx # Color finish chip selector
-    │   │   ├── ColorVariantSelector.types.ts # Color selector props contract
-    │   │   ├── LearnMoreModal.tsx     # Product/plan highlight modal
-    │   │   ├── LearnMoreModal.constants.ts # Step-to-eyebrow lookup map
-    │   │   ├── LearnMoreModal.types.ts # Learn More modal props & target union
-    │   │   ├── PlanCard.tsx           # Monitoring plan selection card
-    │   │   ├── PlanCard.types.ts      # Plan card props contract
-    │   │   ├── ProductCard.tsx        # Hardware card with variant & stepper controls
-    │   │   ├── ProductCard.types.ts   # Product card props contract
-    │   │   ├── ReviewPanel.tsx        # Live grouped summary, shipping & financing
-    │   │   ├── ReviewPanel.types.ts   # Review panel props contract
-    │   │   ├── StepAccordion.tsx      # Collapsible 4-step accordion container
-    │   │   ├── StepAccordion.constants.ts # Step icon & copy key lookup maps
-    │   │   └── StepAccordion.types.ts # Step accordion props contract
+    │   │   ├── BundleBuilder/         # BundleBuilder.tsx, BundleBuilderView.tsx, .types.ts, .module.css
+    │   │   ├── CheckoutModal/         # CheckoutModal.tsx, CheckoutModal.types.ts, CheckoutModal.module.css
+    │   │   ├── ColorVariantSelector/  # ColorVariantSelector.tsx, ColorVariantSelector.types.ts, ColorVariantSelector.module.css
+    │   │   ├── LearnMoreModal/        # LearnMoreModal.tsx, .types.ts, .constants.ts, .module.css
+    │   │   ├── PlanCard/              # PlanCard.tsx, PlanCard.types.ts, PlanCard.module.css
+    │   │   ├── ProductCard/           # ProductCard.tsx, ProductCard.types.ts, ProductCard.module.css
+    │   │   ├── ReviewPanel/           # ReviewPanel.tsx, ReviewPanel.types.ts, ReviewPanel.module.css
+    │   │   └── StepAccordion/         # StepAccordion.tsx, .types.ts, .constants.ts, .module.css
     │   ├── constants/
     │   │   └── bundle.ts              # Shared category label key mappings
     │   ├── data/
@@ -243,10 +232,13 @@ ecomexperts-bundle-builder/
     │   │   ├── storage.schemas.ts     # Zod schemas & prototype-pollution key filters
     │   │   └── storage.ts             # Validated localStorage persistence
     │   ├── hooks/
-    │   │   └── useBundleBuilder.ts    # Zustand store + TanStack Query + localStorage hydration
+    │   │   ├── useBundleBuilder/      # useBundleBuilder.ts, .constants.ts, .types.ts, .utils.ts
+    │   │   └── useStepScrollSnap/     # useStepScrollSnap.ts, .constants.ts, .types.ts
     │   ├── store/
     │   │   ├── useBundleStore.ts      # Vanilla Zustand store factory & selector hook
     │   │   └── useBundleStore.types.ts# Store state, actions & API contracts
+    │   ├── styles/
+    │   │   └── BundleCard.module.css  # Shared ProductCard & PlanCard styles
     │   └── types/
     │       └── bundle.ts              # Shared TypeScript contracts
     └── shared/

@@ -1,15 +1,15 @@
 "use client";
 
 import Image from "next/image";
+import { ColorVariantSelector } from "@features/bundle-builder/components/ColorVariantSelector/ColorVariantSelector";
 import { DEFAULT_VARIANT_ID } from "@features/bundle-builder/domain/catalog";
 import { formatCents, toCents } from "@features/bundle-builder/domain/pricing";
+import cardStyles from "@features/bundle-builder/styles/BundleCard.module.css";
 import { useI18n } from "@lib/i18n/I18nProvider";
 import { Badge } from "@ui/Badge/Badge";
 import { LinkButton } from "@ui/LinkButton/LinkButton";
 import { PriceTag } from "@ui/PriceTag/PriceTag";
 import { QuantityStepper } from "@ui/QuantityStepper/QuantityStepper";
-import cardStyles from "./BundleCard.module.css";
-import { ColorVariantSelector } from "./ColorVariantSelector";
 import styles from "./ProductCard.module.css";
 import type { ProductCardProps } from "./ProductCard.types";
 

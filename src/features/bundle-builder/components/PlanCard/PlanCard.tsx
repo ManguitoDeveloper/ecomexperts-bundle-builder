@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import { formatCents, toCents } from "@features/bundle-builder/domain/pricing";
+import cardStyles from "@features/bundle-builder/styles/BundleCard.module.css";
 import { useI18n } from "@lib/i18n/I18nProvider";
 import { Badge } from "@ui/Badge/Badge";
 import { LinkButton } from "@ui/LinkButton/LinkButton";
 import { PriceTag } from "@ui/PriceTag/PriceTag";
-import cardStyles from "./BundleCard.module.css";
 import styles from "./PlanCard.module.css";
 import type { PlanCardProps } from "./PlanCard.types";
 

@@ -1,7 +1,7 @@
 import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { BundleBuilder } from "@features/bundle-builder/components/BundleBuilder";
+import { BundleBuilder } from "@features/bundle-builder/components/BundleBuilder/BundleBuilder";
 import { getBundleCatalog } from "@features/bundle-builder/domain/catalog";
 import { BUNDLE_STORAGE_KEY } from "@features/bundle-builder/domain/storage";
 import { QueryProvider } from "@shared/providers/QueryProvider";

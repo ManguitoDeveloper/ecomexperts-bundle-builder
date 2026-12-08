@@ -1,4 +1,4 @@
-import { BundleBuilder } from "@features/bundle-builder/components/BundleBuilder";
+import { BundleBuilder } from "@features/bundle-builder/components/BundleBuilder/BundleBuilder";
 import { getBundleCatalog } from "@features/bundle-builder/domain/catalog";
 
 export default function HomePage() {

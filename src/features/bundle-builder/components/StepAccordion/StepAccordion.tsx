@@ -2,6 +2,8 @@
 
 import { useId } from "react";
 import { ChevronIcon } from "@features/bundle-builder/components/icons/ChevronIcon";
+import { PlanCard } from "@features/bundle-builder/components/PlanCard/PlanCard";
+import { ProductCard } from "@features/bundle-builder/components/ProductCard/ProductCard";
 import { useStepScrollSnap } from "@features/bundle-builder/hooks/useStepScrollSnap/useStepScrollSnap";
 import type { StepId } from "@features/bundle-builder/types/bundle";
 import {
@@ -19,8 +21,6 @@ import { useI18n } from "@lib/i18n/I18nProvider";
 import { Button } from "@ui/Button/Button";
 import { Collapsible } from "@ui/Collapsible/Collapsible";
 import { Eyebrow } from "@ui/Eyebrow/Eyebrow";
-import { PlanCard } from "./PlanCard";
-import { ProductCard } from "./ProductCard";
 import { STEP_COPY_KEYS, STEP_ICON_MAP } from "./StepAccordion.constants";
 import styles from "./StepAccordion.module.css";
 import type { StepAccordionProps } from "./StepAccordion.types";

@@ -1,6 +1,6 @@
 "use client";
 
-import { useBundleBuilder } from "@features/bundle-builder/hooks/useBundleBuilder";
+import { useBundleBuilder } from "@features/bundle-builder/hooks/useBundleBuilder/useBundleBuilder";
 import type { BundleBuilderProps } from "./BundleBuilder.types";
 import { BundleBuilderView } from "./BundleBuilderView";
 
