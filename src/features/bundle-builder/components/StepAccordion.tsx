@@ -2,6 +2,8 @@
 
 import { useId } from "react";
 import { ChevronIcon } from "@features/bundle-builder/components/icons/ChevronIcon";
+import { useStepScrollSnap } from "@features/bundle-builder/hooks/useStepScrollSnap/useStepScrollSnap";
+import type { StepId } from "@features/bundle-builder/types/bundle";
 import {
   DEFAULT_VARIANT_ID,
   getDefaultVariantId,
@@ -40,6 +42,22 @@ export function StepAccordion({
   const baseId = useId();
   const isHubLockedBySensors =
     getNonHubSensorTotal(catalog, state.quantities) > 0;
+  const { getStepSectionRef, requestScrollToStep } = useStepScrollSnap({
+    steps: catalog.steps,
+    openStepId: state.openStepId,
+  });
+
+  const handleStepHeaderClick = (stepId: StepId) => {
+    if (state.openStepId !== stepId) {
+      requestScrollToStep(stepId);
+    }
+    onToggleStep(stepId);
+  };
+
+  const handleNextStepClick = (nextStepId: StepId) => {
+    requestScrollToStep(nextStepId);
+    onSelectStep(nextStepId);
+  };
 
   return (
     <div className={styles.accordion}>
@@ -57,7 +75,11 @@ export function StepAccordion({
           : styles.stepBox;
 
         return (
-          <section key={step.id} className={styles.stepSection}>
+          <section
+            key={step.id}
+            ref={getStepSectionRef(step.id)}
+            className={styles.stepSection}
+          >
             <div className={stepBoxClassName}>
               <Eyebrow className={styles.stepEyebrow}>{t(stepCopyKeys.label)}</Eyebrow>
 
@@ -67,7 +89,7 @@ export function StepAccordion({
                 className={styles.stepHeaderButton}
                 aria-expanded={isOpen}
                 aria-controls={panelId}
-                onClick={() => onToggleStep(step.id)}
+                onClick={() => handleStepHeaderClick(step.id)}
               >
                 <span className={styles.stepHeaderLeft}>
                   <StepIcon className={styles.stepIcon} width={26} height={26} />
@@ -156,7 +178,7 @@ export function StepAccordion({
                       <Button
                         variant="outline"
                         size="md"
-                        onClick={() => onSelectStep(nextStepId)}
+                        onClick={() => handleNextStepClick(nextStepId)}
                       >
                         {t(stepCopyKeys.nextLabel)}
                       </Button>

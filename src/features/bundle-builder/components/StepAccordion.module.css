@@ -2,10 +2,12 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  overflow-anchor: none;
 }
 
 .stepSection {
   padding: 0;
+  scroll-margin-top: 24px;
 }
 
 .stepEyebrow {
@@ -133,6 +135,10 @@
 @media (max-width: 767px) {
   .accordion {
     gap: 0;
+  }
+
+  .stepSection {
+    scroll-margin-top: 16px;
   }
 
   .stepEyebrow {
